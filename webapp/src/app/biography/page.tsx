@@ -1,3 +1,4 @@
+import Footer from "../components/footer";
 import Header from "../components/header";
 
 
@@ -31,9 +32,19 @@ export default function Bio() {
           While her official discography is yet to be unveiled to the world, Bri is actively working on exciting projects that promise to captivate and move her audience. Her music is a testament to her unwavering commitment to her craft and her unbridled passion for creating something beautiful.
         </p>
         <p className="text-lg text-[var(--color-accent)] max-w-4xl text-left pop">
-          You can connect with Bri and stay updated on her musical journey through her Instagram profile @ms.brinicole. As she continues to hone her craft and prepare for her forthcoming releases, Bri is poised to make a significant mark in the music industry. For those who appreciate the soulful sounds of artists like H.E.R, SZA, and Rihanna, Bri is an artist to watch. She’s on the cusp of sharing her unique musical journey, and her melodies are sure to resonate deeply with anyone who listens. Keep an ear out for this rising star in the R&B constellation; Bri is ready to take you on a musical adventure you won’t want to miss.
+          You can connect with Bri and stay updated on her musical journey through her Instagram profile{" "}
+          <a
+            href="https://www.instagram.com/ms.brinicole/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-[var(--color-primary)]"
+          >
+            @ms.brinicole
+          </a>. As she continues to hone her craft and prepare for her forthcoming releases, Bri is poised to make a significant mark in the music industry. For those who appreciate the soulful sounds of artists like H.E.R, SZA, and Rihanna, Bri is an artist to watch. She’s on the cusp of sharing her unique musical journey, and her melodies are sure to resonate deeply with anyone who listens. Keep an ear out for this rising star in the R&B constellation; Bri is ready to take you on a musical adventure you won’t want to miss.
         </p>    
       </section>
+
+      <br/><Footer />
     </main>
     </>
   );

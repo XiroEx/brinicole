@@ -1,10 +1,11 @@
 import Hero from "./components/hero";
 import Socials from "./components/socials";
 import ContactForm from "./components/contact-form";
+import Footer from "./components/footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-[var(--color-bg-dark)] to-[var(--color-bg-light)] flex flex-col items-center justify-center ">
+    <main className="min-h-screen bg-gradient-to-b from-[var(--color-bg-dark)] to-[var(--color-bg-light)] flex flex-col items-center justify-center">
       {/* Hero Section */}
       <section className="w-full max-w-6xl px-6 pt-8 flex flex-col items-center text-center">
           <Hero/>
@@ -63,10 +64,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <footer className="w-full max-w-3xl px-6 py-8 flex flex-col items-center">
-        <span className="text-xs text-[var(--color-secondary)]">&copy; {new Date().getFullYear()} Bri Nicole</span>
-      </footer>
+      <Footer />
     </main>
   );
 }
